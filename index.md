@@ -1,10 +1,12 @@
+# Welcome to My Website 🔱
+
 apple
 
 **banana**
 
-![triton](./images/triton.png)
+![Triton](./images/triton.png)
 
-#secret triton button
+## Secret Triton Button
 
 <button onclick="alert('Congratulations! You are officially a Triton! 🔱')">
     Click for a surprise
